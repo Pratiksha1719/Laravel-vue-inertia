@@ -1,0 +1,11 @@
+- defineProps declares what data Laravel passes to this page
+- reactive variables
+- loop data (v-loop)
+- how to render component with inertia , with passing some parameters
+- went through with inertia documentation
+- what is shared data
+- PropertyContext 
+- renderContext
+- render and with()
+- redirections
+- route concept
